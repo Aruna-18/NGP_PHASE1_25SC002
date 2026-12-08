@@ -4,3 +4,35 @@
         System.out.println("NGP \"CS\" BATCH");  //using the escape sequence "\"
     }
   }
+
+2.Unit Digit:
+  import java.util.*;
+  class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();    //1234
+        int b = obj.nextInt();    //456
+        System.out.println(a%10 + " " +b%10);   //4  6
+    }
+  }
+
+3.Float value:
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        Float a = obj.nextFloat();    
+        System.out.println(" Given Input = " + a);   //to get 2.1234 as 2.12 put "printf(" Given Input = %f" , a);"
+    }
+ }
+
+4.Getting a Character:
+ import java.util.*;
+ class Main{
+    public static void main (String[] args){
+        Scanner obj = new Scanner(System.in);
+        char c = obj.next().charAt(0);
+        System.out.println(c);
+        
+    }
+ }
