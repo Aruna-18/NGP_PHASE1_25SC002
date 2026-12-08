@@ -51,6 +51,138 @@
     }
  }
 
+6.Greatest of Two numbers:
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        int y = obj.nextInt();
+        
+        if(x>y)
+         System.out.println( x + " is greater");
+        else
+         System.out.println( y + " is greater");
+    }
+ }
+
+7.Finding the Nature of the Number:
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        
+        if(x>0)
+         System.out.println("Positive");
+         
+        else if(x<0)
+         System.out.println("Negative");
+         
+        else
+         System.out.println("Zero");
+    }
+}
+
+8.Numbers Divisible by 3:
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        int y = x%3;
+        
+        if(y==0)
+         System.out.println("DIVISIBLE BY 3");
+         
+        else 
+         System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER %d",y);
+         
+    }    
+ }
+
+9.Divisible by Two Numbers:
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){                 
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        
+        if(x%3==0 && x%5==0)                            
+         System.out.print("HiHello");
+         
+        else if (x%5==0)
+         System.out.print("Hello");
+        
+        else if(x%3==0)
+         System.out.print("Hi");
+         
+    }    
+ }
+                      OR
+
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        
+       if(x%3==0 )
+         System.out.print("Hi");
+         
+       if (x%5==0)
+         System.out.print("Hello");
+         
+    }    
+} 
+
+10.Finding the leap year for Century and Non century years
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner obj = new Scanner(System.in);
+        int x = obj.nextInt();
+        
+       if(x%400==0 || (x%4==0  && x%100!=0))
+        System.out.print("Leap Year");
+
+       else 
+       System.out.print("Not A Leap Year");
+       
+    }    
+ }
+
+11.Electricity Charge:
+ import java.util.*;
+ class Main
+ {
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a<=100)
+        {
+            System.out.println(a*10);
+        }
+        else if(a>100 && a<=200)
+        {
+            int b = 100*10 + (200-a)*15;
+            System.out.println(b);
+        }
+        else if(a>200 && a<=300)
+        {
+            int c = 100*10 + 100*15 + (300-a)*20;
+            System.out.println(c);
+        }
+        else
+        {
+            int d = 100*10 + 100*15 + 100*20 + (a-300)*25;
+            System.out.println(d);
+        }
+      }
+   }
+
+
 
 
 
