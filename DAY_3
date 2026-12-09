@@ -1,0 +1,48 @@
+1.Railway Time Calculation:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int h = obj.nextInt();
+	    int m = obj.nextInt();
+	    int s = obj.nextInt();
+	    
+	    if((h>=0 && h<=23)&&(m>=0 && m<=59)&&(s>=0 && m<=59))
+	     System.out.print("VALID");
+	    else
+	     System.out.print("INVALID");
+	    obj.close();
+	}
+ }
+
+2.Using switch Statement:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int n = obj.nextInt();
+	    
+	    switch(n){
+	        case 1:
+	           System.out.print("CSE");
+	           break;
+	        case 2:
+	            System.out.print("EEE");
+	            break;
+	        case 3:
+	            System.out.print("CSBS");
+	            break;
+	        case 4:
+	            System.out.print("CS");
+	            break;
+	        case 5:
+	            System.out.print("AIML");
+	            break;
+	        default:
+	            System.out.print("INVALID");
+	    }
+	    obj.close();
+	 }
+ }
