@@ -80,7 +80,7 @@
 	 }
   }
 
-3.For loop with Starting and Ending range from user
+4.For loop with Starting and Ending range from user
  import java.util.*;
  public class Main
  {
@@ -95,7 +95,7 @@
 	   
   }
 
-4.Finding the Factor of the given number:
+5.Finding the Factor of the given number:
  import java.util.*;
  public class Main
  {
@@ -111,7 +111,7 @@
 	   
  }
 
-5.Factorial of the given number:
+6.Factorial of the given number:
  import java.util.*;
  public class Main
  {
@@ -128,7 +128,7 @@
 	    }
   }
 
-6.Multiplication table for given with given range:
+7.Multiplication table for given with given range:
  import java.util.*;
  public class Main
  {
@@ -145,7 +145,7 @@
 	  }
  }
 
-7.Multiplication table without using "*" operator:
+8.Multiplication table without using "*" operator:
  import java.util.*;
  public class Main
  {
@@ -164,7 +164,7 @@
 	  }
   }
 
-8.Count the no. of digits in given number:
+9.Count the no. of digits in given number:
  import java.util.*;
  public class Main
  {
@@ -173,15 +173,15 @@
 	    int n = obj.nextInt();
 	    int count=0;
 	    
-	    while(n!=0){
-	        n=n/10;
-	        count++;
+	    while(n!=0){    //123
+	        n=n/10;     //123/10=12 ->1/10=0 loop ends
+	        count++;    //count+1
 	    }
 	    System.out.print(count);
 	   }
  }
 
-9.Sum of Digit in given number:
+10.Sum of Digit in given number:
  import java.util.*;
  public class Main
  {
@@ -190,14 +190,52 @@
 	    int n = obj.nextInt();
 	    int sum=0 ,d;
 	    
-	    while(n!=0){
-	        d=n%10;
-	        sum=sum+d;
-	        n=n/10;}
+	    while(n!=0){    //123
+	        d=n%10;     //123%10=3
+	        sum=sum+d;  //0=0+3
+	        n=n/10;}    //123/10=12
 	        
 	    System.out.print(sum);
 	   }
  }
+
+11.Reverse the given number:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int n = obj.nextInt();
+	    int ans=0 ,d;
+	    
+           while(n!=0){            //345     
+	       d=n%10;            //345%10=4  
+	       ans=ans*10+d;       //0*10+5
+	       n=n/10;            //345/10=34
+	    }
+	    System.out.print(ans);
+	   }
+ }
+
+12.Occurance of the number:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int n = obj.nextInt();
+	    int s = obj.nextInt();
+	    int count=0,d;
+	    
+	    while(n!=0){       //1121
+	        d=n%10;        //1121%10=1
+	        if(d==s)       //1==1
+	           count++;    //count+1
+	        n=n/10;
+	    }
+	    System.out.print(count);
+	   }
+}
 
 
 
