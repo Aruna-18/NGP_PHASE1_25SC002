@@ -46,3 +46,172 @@ public static void main(String[] args)
 	 }
 	 }
  }
+
+3.TCS question to get prime number by getting starting and ending range:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	    Scanner ob = new Scanner(System.in);
+	    int s = ob.nextInt();    //0
+	    int e = ob.nextInt();
+	    
+	    while(s<=1)              //0<=1
+	    s =s+1;                  //s=0+1=1
+        for(int i=s; i<=e; i++){ 
+            int count=0; 
+            for(int j=2; j<=i/2; j++){     
+                if(i%j==0){ 
+                    count++;
+                    break;
+               }
+            }
+            if (count==0)
+            System.out.print(i +" ");
+        }
+        
+	    }
+	 }
+
+4.Armstrong Number:
+ import java.util.*;
+ public class Main
+                             {
+	public static void main(String[] args) {
+	    Scanner ob = new Scanner(System.in);
+	    int s = ob.nextInt();
+	    int x=s,d,count=0,sum=0;
+	    
+	    while(s!=0){
+	        s=s/10;
+	        count++;
+	    }
+	    
+	    s=x;
+	    while(s!=0){
+	        d = s%10;
+	        sum=sum+(int)Math.pow(d,count);
+	        s=s/10;
+	    }
+	    
+	    if(sum==x)
+	    System.out.print("Armstrong number");
+	    else
+	    System.out.print("Npt a Armstrong number");
+	    }
+	 }
+
+5.Base 1 & Base 3 Combination:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {            //    *****
+	    Scanner ob = new Scanner(System.in);            //   *****
+	    int n = ob.nextInt();                           //  *****
+	    int r,c;                                        // *****
+	                                                    //*****
+	    for(r=0; r<n; r++,System.out.println()){
+	         
+	         for(c=0; c<n-r-1; c++){
+	             System.out.print(" ");
+	         }
+	         for(c=0; c<n; c++){
+	             System.out.print("*");
+	         }      
+	    }
+	 }
+ }
+
+6.Base 2 & Base 1 Combination:
+ import java.util.*;                                 //*****
+ public class Main                                   // ***** 
+ {                                                   //  *****
+	public static void main(String[] args) {         //   *****
+	    Scanner ob = new Scanner(System.in);         //    *****
+	    int n = ob.nextInt();
+	    int r,c;
+	    
+	    for(r=0; r<n; r++,System.out.println()){
+	         
+	         for(c=0; c<=r-1; c++){
+	             System.out.print(" ");
+	         }
+	         for(c=0; c<n; c++){
+	             System.out.print("*");
+	         }
+	 }
+ }
+ }	
+
+7.Base 2 & Base 3 Cmobination:
+1.Prime digit count:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args)
+{                                                         //********** 
+   Scanner sc = new Scanner(System.in);                   //**** ****
+   int count = 0;                                         //***  ***
+   int n = sc.nextInt();                                  //**   **
+   while( n!= 0)                                          //*    *
+   {
+       int d = n%10;
+       if(d==2||d==3||d==5||d==7)
+       {
+           count++;
+       }
+       n = n/10;
+   }
+   System.out.println(count);
+}
+}
+       THEN ALSO
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {             //*    *
+	    Scanner ob = new Scanner(System.in);             //**   **
+	    int n = ob.nextInt();                            //***  ***
+	    int r,c;                                         //**** ****
+	                                                     //**********
+	    for(r=0; r<n; r++,System.out.println()){
+	         
+	         for(c=0; c<=r; c++){
+	             System.out.print("*");
+	         }
+	         for(c=0; c<n-r-1; c++){
+	             System.out.print(" ");
+	         }
+	         for(c=0; c<=r; c++){
+	             System.out.print("*");
+	         }
+	 }
+}
+}	 
+
+8.Up and Down combination of Base 2:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {             //*
+	    Scanner ob = new Scanner(System.in);             //**
+	    int n = ob.nextInt();                            //***
+	    int r,c;                                         //****
+	                                                     //*****
+	    for(r=0; r<n-1; r++,System.out.println()){       //****
+	                                                     //***
+	         for(c=0; c<=r; c++){                        //**
+	             System.out.print("*");                  //*
+	         }
+	    }
+	    for(r=0; r<n; r++,System.out.println()){
+	         
+	            for(c=0; c<n-r; c++){
+	             System.out.print("*");
+	            }
+	         
+	 }
+   }
+}	 
+
+
