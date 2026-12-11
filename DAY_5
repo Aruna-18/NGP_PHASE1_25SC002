@@ -1,0 +1,377 @@
+1.Square Pattern:
+ import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	Scanner ob = new Scanner (System.in);
+	int n = ob.nextInt();
+	int r,c;
+	
+	for(r=0; r<n; r++, System.out.println()){
+	    for(c=0; c<n; c++){
+	        if(r==0 || r==n-1 || c==0 || c==n-1)
+	         System.out.print("*");
+	        else
+	         System.out.print(" ");
+	         
+	    }
+	 }
+	}
+ }
+*****
+*	  *
+*   *
+*   *
+*****
+
+
+2.Cross Pattern:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner ob = new Scanner (System.in);
+	int n = ob.nextInt();
+	int r,c;
+	
+	for(r=0; r<n; r++, System.out.println()){
+	    for(c=0; c<n; c++){
+	        if(r==c || r==n-c-1)
+	         System.out.print("*");
+	        else
+	         System.out.print(" ");
+	         
+	    }
+	}
+}}
+ *    *
+  *  *
+   *
+ *  *
+*    *
+
+3.0's & 1's Pattern:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner ob = new Scanner (System.in);
+	int n = ob.nextInt();
+	int r,c,result=0;
+	
+	for(r=0; r<n; r++, System.out.println()){
+	    for(c=0; c<n; c++){
+	        result=r+c;
+	        if(result%2==0)
+	         System.out.print("0");
+	        else
+	         System.out.print("1");
+	          }
+	       }
+    }
+}
+0101
+1010
+0101
+1010
+
+DATA STRUCTURE: 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure.
+
+DEFINITION:
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+
+ARRAY:
+The most basic and widely used data structure is the Array. 
+
+What is an Array?
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+
+SCALAR VARIABLE:
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+
+Advantages of Array: 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.
+
+Syntax: 
+datatype arrayname[]=new datatype[];
+
+1.Printing the Elements in Array:
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a[] =new int[n];
+        
+        for(int i=0; i<n; i++){
+            a[i] = sc.nextInt();
+        }
+        
+        for( int i=0; i<n; i++){
+            System.out.print(a[i]+ " ");
+        }
+    }
+}
+5
+1 2 3 4 5
+1 2 3 4 5
+
+2.Sum of Array elements:
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a[] =new int[n];
+        int sum=0;
+        
+        for(int i=0; i<n; i++){
+            a[i] = sc.nextInt();
+        }
+        
+        for( int i=0; i<n; i++){
+            sum = sum + a[i];
+        }
+        System.out.print("Sum = " + sum);
+    }
+}
+5
+1 2 3 4 5
+Sum = 15
+
+3.Counting Odd and Even elements in an Array:
+import java.util.*;
+class Main{
+    public static void main(String [] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a[] =new int[n];
+        int sum=0,oc=0,ec=0;
+        
+        for(int i=0; i<n; i++){
+            a[i] = sc.nextInt();
+            if(a[i]%2==0)
+              ec++;
+            else
+             oc++;
+        }
+     System.out.println("Even count = " + ec);
+     System.out.println("Odd count = " + oc);
+    }
+}
+5
+1 2 3 4 5
+Even count = 2
+Odd count = 3
+
+4.Swapping with Temp:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int x = sc.nextInt();
+		int y = sc.nextInt();
+		int temp;
+
+		System.out.println("Before: " + x +" "+ y);
+		temp=x;
+		x=y;
+		y=temp;
+		System.out.println("After: "+ x +" "+y);
+}}
+4 5
+Before = 4 5
+After = 5 4
+
+5.Swapping without Temp:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int x = sc.nextInt();
+		int y = sc.nextInt();
+
+		System.out.println("Before: " + x +" "+ y);
+		x=x+y;
+		y=x-y;
+		x=x-y;
+		System.out.println("After: "+ x +" "+y);
+}}
+1 2
+Before = 1 2
+After = 2 1
+
+6.Swapping with XOR:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int x = sc.nextInt();
+		int y = sc.nextInt();
+
+		System.out.println("Before: " + x +" "+ y);
+		x=x^y;
+		y=x^y;
+		x=x^y;
+		System.out.println("After: "+ x +" "+y);
+}}
+6 7
+Before = 6 7
+After = 7 6
+
+7.Reversing of an Array:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		int i;
+		for( i=0; i<n; i++){
+		    a[i] = sc.nextInt();
+		}
+		System.out.println("Before ");
+		for(i=0; i<n; i++){
+		    System.out.println(a[i]);
+		}
+		System.out.println("After ");
+		for(i=n-1; i<n; i--){
+		    System.out.println( a[i]);
+		}
+	
+	}
+}
+3 1 2 3
+Before
+1 
+2
+3
+After 
+3 
+2 
+1
+
+8.Deloitte company question:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {      //array element should be divisible of 3 and should be even then increase the count and sum them.
+  Scanner sc = new Scanner(System.in);             calculate the average then show the count,sum,average
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		int i,c=0,s=0;
+		for( i=0; i<n; i++){
+		    a[i] = sc.nextInt();
+		    if(a[i]%3==0 && a[i]%2==0){
+		        s=s+a[i];
+		        c++;
+		        
+		    }
+	    }
+	    System.out.println("Count = " +c);
+	    System.out.println("Sum = " +s);
+	    float avg = (float)s/c;
+	    System.out.printf("Average = %.2f",avg);
+	}
+}
+3 12 6 1
+Count = 2
+Sum = 18
+Average = 9.00
+
+9.Revering the Array with starting & ending range:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		
+		for(int i=0; i<n; i++){
+		    a[i] = sc.nextInt();
+		}    
+		 int s=0;
+		 int e=n-1;
+		 while(s<e){
+		     int temp = a[s];
+		     a[s] = a[e];
+		     a[e] = temp;
+		     s++;
+		     e--;
+		 }
+		 for(int i=0; i<n; i++){
+		     System.out.print(a[i] +" ");
+		 }
+	}
+}
+5 
+10 20 30 40 50
+50 40 30 20 10 
+
+10.Linear searching:
+import java.util.*;
+class Main {
+	public static void main(String [] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		
+		for(int i=0; i<n; i++){
+		    a[i] = sc.nextInt();
+		}    
+		int key = sc.nextInt();
+		int flag=0;
+		
+		for(int i=0; i<n; i++){
+		    if(a[i]==key)
+		      flag++;
+		}
+		System.out.println(flag);
+		if(flag!=0)
+		 System.out.print("Match element found " + key);
+		else
+		 System.out.print("Match element not found");
+	}
+}
+5
+1 2 3 4 5
+4
+1
+Match element found 4
+
+
+
+
+
+
+
+
+
+
