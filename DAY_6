@@ -1,0 +1,51 @@
+1.Finding the missing element in array: //268:Leetcode
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		int t=0;
+		
+		for(int i=0; i<n-1; i++){
+		    a[i] = sc.nextInt();
+		     t=t+a[i];
+		}
+		int sum =0 ;
+		sum=n*(n+1)/2;
+		int m=sum-t;
+		System.out.print("Missing number=" + );
+	}
+}
+5
+1 2 3 4
+Missing number=5
+
+2.Leetcode:Single number: //136
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n = nums.length;
+        int s=0;
+        for(int i=0; i<n; i++){
+            s=s^nums[i];
+         }
+         return s;
+    }
+}
+nums =[2,2,1]
+1
+
+3.Leetcode: Running Sum of Id array: //1480
+class Solution {
+    public int[] runningSum(int[] nums) {
+       int n =nums.length;
+       int i;
+       for(i=1;i<n;i++){
+        nums[i] = nums[i-1]+nums[i];
+        } 
+    return nums;
+    }
+}
+nums =[1,2,3,4]
+[1,3,6,10]
