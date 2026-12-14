@@ -201,7 +201,7 @@ public class Main
 2
 30 40 50 10 20
 
-11.
+11.Right rotation:
 import java.util.*;
 public class Main
 {
@@ -228,4 +228,7 @@ public class Main
 		}
 	}	
 }               
-
+5
+10 20 30 40 50
+2
+40 50 10 20 30
