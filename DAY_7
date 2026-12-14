@@ -237,4 +237,40 @@ public class Main
 slow and steady
 wols dna ydaets
 
+14.Using StringBuffer:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+     Scanner sc = new Scanner (System.in);
+     String s1 = sc.nextLine();
+     String s2 = sc.nextLine();
+     StringBuilder sb = new StringBuilder(s1);
+     sb.append(s2);
+     System.out.print(sb);
+	}
+}
+Aruna
+Jothiraj
+ArunaJothiraj
+
+15.Deleting the String using StringBuffer:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+     Scanner sc = new Scanner (System.in);
+     String s = sc.nextLine();
+     int st= sc.nextInt();
+     int ed= sc.nextInt();
+     StringBuilder sb = new StringBuilder(s);
+     sb.delete(st,ed);
+     System.out.print(sb);
+	}
+}
+Aruna
+1
+4
+Aa
+
 
