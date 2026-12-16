@@ -110,3 +110,74 @@ public class Main
 }
 10 20 30
 Simple Interest = 60.0
+
+6.Square and Cube of given number:
+import java.util.*;
+class Main{
+    int n;
+    Main(int num){
+        this.n=num;
+    }
+    void display(){
+        System.out.println("Square : "+n*n);
+        System.out.println("Cube : "+n*n*n);
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main(n);
+        obj.display();
+    }
+}
+3
+Square : 9
+Cube : 27
+
+7.Method with no arg & no return type:(Perfect Square)
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+    }
+    public static void main(String[] args){
+        Main m = new Main();
+        m.ps();
+    }
+}
+9
+Prefect Square
+
+8.Method with arg & no  return type:(Perfect Cube):
+import java.util.*;
+class Main{
+    void pc(int n){
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.print("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not Perfect Cube");
+        
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main();
+        obj.pc(n);
+    }
+}
+27
+Perfect Cube
