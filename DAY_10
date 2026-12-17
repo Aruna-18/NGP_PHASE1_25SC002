@@ -1,0 +1,214 @@
+1.Single Inheritance:
+class Gfather{
+    void g1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Gfather{
+    void g2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+public static void main(String[] args){
+    Father f = new Father();
+    Gfather g = new Gfather();
+    g.g1();
+    f.g2();
+    f.g1();
+ }  
+}
+Silver
+Gold
+Silver
+
+2.Multilevel Inheritance:
+class Gfather{
+    void g1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Gfather{
+    void g2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void g3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+public static void main(String[] args){
+    System.out.println("Son Properties");
+    Son s = new Son();
+    s.g1();
+    s.g2();
+    s.g3();
+    System.out.println("Father Properties");
+    Father f = new Father();
+    f.g1();
+    f.g2();
+    System.out.println("GrandFather Properties");
+    Gfather g = new Gfather();
+    g.g1();
+ }  
+}
+Son Properties
+Silver
+Gold
+Diamond
+Father Properties
+Silver
+Gold
+GrandFather properties
+Silver
+
+3.Hierarchical Inheritance:
+class Father{
+    void g(){
+        System.out.println("Silver");
+    }
+}
+class Daugther extends Father{
+    void g1(){
+        System.out.println("Diamond");
+    }
+}
+class Son extends Father{
+    void g2(){
+        System.out.println("Gold");
+    }
+}
+class Main{
+public static void main(String[] args){
+    System.out.println("Father Properties");
+    Father f = new Father();
+    f.g();
+    System.out.println("Daugther Properties");
+    Daugther d = new Daugther();
+    d.g();
+    d.g1();
+    System.out.println("Son Properties");
+    Son s = new Son();
+    s.g();
+    s.g2();
+ }  
+}
+Father Properties
+Silver
+Daugther Properties
+Silver 
+Diamond
+Son Properties
+Silver 
+Gold
+
+4.Hybrid Inheritance:
+class Gfather{
+    void g(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Gfather{
+    void g1(){
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father{
+    void sg1(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void g2(){
+        System.out.println("Pearl");
+    }
+}
+class Main{
+public static void main(String[] args){
+    System.out.println("GrandFather Properties");
+    Gfather gf = new Gfather();
+    gf.g();
+    System.out.println("Father Properties");
+    Father f = new Father();
+    f.g();
+    f.g1();
+    System.out.println("Mother Properties");
+   Mother m = new Mother();
+   m.g1();
+   m.sg1();
+   m.g();
+   System.out.println("Son Properties");
+   Son s = new Son();
+   s.g();
+   s.g1();
+   s.g2();
+ }  
+}
+GrandFather Properties
+Silver
+Father Properties
+Silver
+Diamond
+Mother Properties
+Diamond
+Gold
+Silver
+Son Properties
+Silver 
+Diamond
+Pearl
+
+5.
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
