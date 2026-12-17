@@ -180,4 +180,71 @@ class Main{
     }
 }
 27
-Perfect Cube
+Perfect Cubeimport java.util.*;
+
+
+9.Method with no arg & with return type:(Adam number)
+class Main{
+    int n;
+    boolean adam(){
+        int rev=0,temp=n;
+        while(n!=0){
+            int d = n%10;
+            rev = rev*10 + d;
+            n = n/10;
+        }
+         int sq1 = temp*temp;
+         int sq2 = rev*rev;
+        int r=0;
+        while(sq1!=0){
+            int d = sq1%10;
+            r=r*10+d;
+            sq1=sq1/10;
+        }
+        return r==sq2;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        Main o = new Main();
+        if(o.adam()){
+            System.out.print("Adam number");
+        }
+        else{
+            System.out.print("Not a Adam number");
+        }
+        
+    }
+}
+12
+Adam number
+
+10.Method with No arg & with return type:(Harshad number)
+import java.util.*;
+class Main{
+    boolean harshad(int n){
+        int sum=0,temp=n;
+        while(n!=0){
+            int d = n%10;
+            sum = sum*10+d;
+            n=n/10;
+        }
+        if(n%sum==0){
+            System.out.println("Harshad number");
+            return true;
+        }
+        else{
+            System.out.println("Not a Harshad number");
+            return false;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main o = new Main();
+        o.harshad(n);
+    }
+}
+18
+Harshad number
+
