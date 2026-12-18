@@ -1,0 +1,322 @@
+1.Polymorpshism:(Different number of Parameters)
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+       System.out.println(a+b+c); 
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        Main  o = new Main();
+        o.add(a,b);
+        o.add(a,b,c);
+    }
+}
+2 4 6
+6
+12
+
+2.Different Types of Datatypes:
+import java.util.*;
+class Main{
+    void display(int i,float f){
+        System.out.println(i+" "+f);
+    }
+    void display(double d,char c){
+       System.out.println(d+" "+c); 
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i = sc.nextInt();
+        float f = sc.nextFloat();
+        double d = sc.nextDouble();
+        char c = sc.next().charAt(0);
+        Main  o = new Main();
+        o.display(i,f);
+        o.display(d,c);
+    }
+}
+2 2.0 4.33 a
+2 2.0
+4.33 a
+
+3.Different order of Paramters:
+import java.util.*;
+class Main{
+    void display(int i,char c){
+        System.out.println(i+" "+c);
+    }
+    void display(char c,int i){
+       System.out.println(c+" "+i); 
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i = sc.nextInt();
+        char c = sc.next().charAt(0);
+        Main  o = new Main();
+        o.display(i,c);
+        o.display(c,i);
+    }
+}
+10 A
+10 A
+A 10
+
+4.Student Mark Calculation:(Method Overloading)
+import java.util.*;
+class Student {
+	String name;
+	int rollno;
+	Student(String na,int r) {
+		this.name=na;
+		this.rollno=r;
+		System.out.println("Student Name: "+name);
+		System.out.println("Register number: "+rollno);
+	}
+	void add(int m1,int m2) {
+		System.out.println("Total:"+(m1+m2));
+	}
+	void add(int m1,int m2,int m3) {
+		System.out.println("Total:"+(m1+m2+m3));
+	}
+	void add(int m1,int m2,int m3,int m4) {
+		System.out.println("Total:"+(m1+m2+m3+m4));
+	}
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		System.out.println("Enter your Name:");
+		String na = sc.nextLine();
+		System.out.println("Enter your Rollnumber:");
+		int r = sc.nextInt();
+		System.out.println("Enter the Number of Subjects upto 4:");
+		int s = sc.nextInt();
+		switch(s) {
+		case(2): 
+				System.out.println("Enter mark1:");
+				  int m1 = sc.nextInt();
+				System.out.println("Enter mark2:");
+				int m2 = sc.nextInt();
+				Student s2 = new Student(na,r);
+				s2.add(m1,m2);
+				break;
+			
+		case(3):
+				System.out.println("Enter mark1:");
+				   m1 = sc.nextInt();
+				System.out.println("Enter mark2:");
+				   m2 = sc.nextInt();
+				System.out.println("Enter mark3:");
+				  int m3 = sc.nextInt();
+				Student s3 = new Student(na,r);
+				s3.add(m1,m2,m3);
+				break;
+			
+		case(4): 
+				System.out.println("Enter mark1:");
+			    m1 = sc.nextInt();
+				System.out.println("Enter mark2:");
+				   m2 = sc.nextInt();
+				System.out.println("Enter mark3:");
+				 m3 = sc.nextInt();
+				System.out.println("Enter mark4:");
+				  int m4 = sc.nextInt();
+				Student s4 = new Student(na,r);
+				s4.add(m1,m2,m3,m4);
+				break;
+			
+			default: 
+				System.out.println("Invalid Input");
+			}
+		}
+	}
+Enter your Name:
+Aruna
+Enter your Rollnumber:
+2
+Enter the number of Subjects upto 4
+2
+Enter mark1:
+90
+Enter mark2:
+90
+Student Name: Aruna
+Register number: 2
+Total:180
+
+5.Choosing the Payment:(Method Overriding)
+class Payment{
+    void Pay(){
+        System.out.println("payment shoul be processed by bank");
+    }
+}
+class Gpay extends Payment{
+    void Pay(){
+        System.out.println("pin is required");
+    }
+}
+class Creditcard extends Payment{
+    void Pay(){
+        System.out.println("number & expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       Payment g=new Gpay();
+       g.Pay();
+       Payment c = new Creditcard();
+       c.Pay();
+    }
+}
+pin is required
+number & expiry date is required
+
+
+6.Shape Area Calculation(Method Overloading):
+import java.util.*;
+class Shape{
+    String sh;
+   Shape(String sh){
+      this.sh=sh;
+      System.out.println("Area calculation for "+sh);
+   }
+}
+class Circle extends Shape{
+    Circle(String sh){
+        super(sh);
+    }
+     void calculateArea(int r){
+        System.out.println(3.14*r*r);
+    }
+}
+class Rectangle extends Shape{
+    Rectangle(String sh){
+        super(sh);
+    }
+     void calculateArea(int l,int br){
+        System.out.println(l*br);
+    }
+}
+class Triangle extends Shape{
+    Triangle(String sh){
+        super(sh);
+    }
+     void calculateArea(int ba,int h){
+        System.out.println(0.5*ba*h);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Select the Area Shape:(Circle,Rectangle,Triangle)");
+        String sh = sc.nextLine();
+        if(sh.equals("Circle")){
+            System.out.println("Enter the Radius: ");
+            int r = sc.nextInt();
+            Circle c = new Circle(sh);
+            c.calculateArea(r);
+        }
+        if(sh.equals("Rectangle")){
+            System.out.println("Enter the Length: ");
+           int l = sc.nextInt();
+           System.out.println("Enter the Breadth: ");
+           int br = sc.nextInt();
+           Rectangle re = new Rectangle(sh);
+           re.calculateArea(l,br);
+        }
+        if(sh.equals("Triangle")){
+            System.out.println("Enter the Base: ");
+            int ba = sc.nextInt();
+            System.out.println("Enter the Height: ");
+            int h = sc.nextInt();
+            Triangle t = new Triangle(sh);
+            t.calculateArea(ba,h);
+        }
+    }
+}
+Select the Area Shape:(Circle,Rectangle,Triangle)
+Triangle
+Enter the Base:
+5
+Enter the Height:
+10
+Area Calculation for Triangle
+25.0
+
+
+
+7.Shape Area Calculation(Method Overriding):
+import java.util.Scanner;
+class Shape{
+    final float pie = 3.14f;
+    Shape(){
+    }
+     void calculateArea(){
+     System.out.println("Shapes are Circle , Triangle and Rectangle !");
+    }
+}
+class Circle extends Shape{
+    int r;
+    Circle(int r){
+        this.r=r;
+    }
+    void calculateArea(){
+        System.out.println("Area of circle is :"+(pierr));
+        }
+    
+}
+class Triangle extends Shape{
+    int ba;
+    int h;
+    Triangle(int ba,int h){
+        this.ba=ba;
+        this.h=h;
+    }
+    void calculateArea(){
+        System.out.println("Area of triangle is :"+(0.5bah));
+        }
+    
+}
+class Rectangle extends Shape{
+    int l , b;
+    Rectangle(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+    void calculateArea(){
+        System.out.println("Area of rectangle is :"+(l*b));
+        }
+    
+}
+class Main{
+    public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter Radius : ");
+    int r = sc.nextInt();
+    System.out.println("Enter Length : ");
+    int l = sc.nextInt();
+    System.out.println("Enter Breadth : ");
+    int b = sc.nextInt();
+    System.out.println("Enter Height : ");
+    int h = sc.nextInt();
+    System.out.println("Enter Base : ");
+    int ba = sc.nextInt();
+    
+    Shape sh = new Shape();
+    sh.calculateArea();
+    
+    Shape C = new Circle(r);
+    C.calculateArea();
+    
+    Shape T = new Triangle(ba,h);
+    T.calculateArea();
+    
+    Shape R = new Rectangle(l,b);
+    R.calculateArea();
+    }
+}
+
