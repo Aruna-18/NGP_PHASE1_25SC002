@@ -126,6 +126,157 @@ class Main{
 }
 
 
+8.Checking for specific value and use isEmpty():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(1));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(20));     //checks whether the elemnt is present or not gives boolean output
+        obj.clear();                              //clear the arraylist
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());        //checks that the arraylist is empty
+    }
+}
+
+
+9.using IndexOf():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(1));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(20));
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        System.out.println(obj.indexOf(10));   //gives the index of the given value
+        System.out.println(obj.lastIndexOf(10));   //if it contains duplicate element it gives the last index of that duplicate element
+    }
+}
+
+
+10.Performing builtin function of LinkedList:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+    LinkedList obj = new LinkedList();
+    obj.add(10);
+    obj.add(20);
+    obj.add(50);
+    System.out.println("List: "+obj);
+    obj.addFirst(30);
+    System.out.println("After addFirst(): "+obj);
+    obj.addLast(40);
+    System.out.println("After addLast(): "+obj);
+    System.out.println("Using get() to get the value: "+obj.get(2));
+    System.out.println("getFirst(): "+obj.getFirst());
+    System.out.println("getLast(): "+obj.getLast());
+    obj.set(1,60);
+    System.out.println("set(): "+obj);
+    obj.remove(3);
+    System.out.println("using remove(): "+obj);
+    System.out.println("revomeFirst(): "+obj.removeFirst());
+    System.out.println("removeLast(): "+obj.removeLast());
+    obj.clear();
+    System.out.println("clear(): "+obj);
+    System.out.println("empty: "+obj.isEmpty());
+    }
+}
+
+
+11.Student marks calculation:
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        ArrayList<Integer> o = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum =0;
+        for(int i=0;i<n;i++){
+            o.add(sc.nextInt());
+        }
+        for(int marks:o){
+            sum=sum+marks;
+        }
+        System.out.println("Total Marks: "+sum);
+        double avg = (double)(sum/n);
+        System.out.println("Average Marks: "+avg);
+   
+    }
+}
+
+
+12.Discount calculation:
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        ArrayList<Integer> o = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int tp =0;
+        double dis=0,fin=0;
+        for(int i=0;i<n;i++){
+            o.add(sc.nextInt());
+        }
+        for(int prices:o){
+            tp=tp+prices;
+        }
+        System.out.println("Total Price:Rs. "+tp);
+        if (tp<1000){
+            System.out.println("No Discount");
+        }
+        else if(tp>=1000 && tp<3000){
+            System.out.println("Discount: 10%");
+             dis = tp*0.1;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        else if(tp>=3000 && tp<5000){
+            System.out.println("Discount: 15%");
+             dis = tp*0.15;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        else{
+            System.out.println("Discount: 20%");
+             dis = tp*0.20;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        fin = tp-dis;
+        System.out.println("Final Bill Amount:Rs. "+(int)fin);
+    }
+}
+
+
+
+
+
 
 
 
