@@ -1,1 +1,138 @@
+1.ArrayList using add():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj = new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.5);
+        obj.add('a');
+        obj.add("Hello");
+        System.out.print(obj);
+    }
+}
+
+
+2.ArrayList using for loop:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(i=sc.nextInt());
+       }
+        System.out.print(obj);
+    }
+}
+
+
+3.Gneric type(input):
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       obj.add(10);
+       obj.add(20);
+       obj.add(30);    //4.5 is given as input it shows error
+        System.out.print(obj);
+    }
+}
+
+
+4.ArrayList to add values in desired position:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);          //can add specific value at specific index
+        System.out.println(obj);
+    }
+}
+
+
+5.get() method:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(1));    //prints the specific value at the given index
+    }
+}
+
+
+6.remove() and set():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(1));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(3);
+        System.out.println(obj);
+    }
+}
+
+
+7.Removing the value by using function and printing the array size:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       ArrayList<Integer> obj = new ArrayList();
+       Scanner sc = new Scanner(System.in);
+       int i,n;
+       n = sc.nextInt();
+       for(i=0;i<n;i++){
+           obj.add(sc.nextInt());
+       }
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(1));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+        System.out.println(obj);
+        System.out.println(obj.size());
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
 
