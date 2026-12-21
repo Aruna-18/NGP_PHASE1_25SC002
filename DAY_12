@@ -274,6 +274,33 @@ class Student{
 }
 
 
+12.Built in Functions of Stack:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+    Stack<Integer> st = new Stack<>();
+    st.push(10);
+    st.push(20);
+    st.push(30);
+    System.out.println("Stack: "+st);
+    st.pop();
+    System.out.println("After pop():"+st);
+    System.out.println("peek element: "+st.peek());
+    System.out.println("empty: "+st.empty());
+    System.out.println("Search element(20):"+st.search(20));
+    st.add(40);
+    System.out.println("after adding 40: "+st);
+    System.out.println("value at index 1: "+st.get(1));
+    System.out.println("set value at index 2: "+st.set(2,200));
+    System.out.println("does 20 contains: "+st.contains(20));
+    System.out.println("remove by using index: "+st.remove(1));
+    System.out.println("size: "+st.size());
+    System.out.println("empty: "+st.isEmpty());
+    System.out.println("First element:"+st.firstElement());
+    }
+}
+
+
 
 
 
