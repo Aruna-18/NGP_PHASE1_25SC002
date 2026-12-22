@@ -1,0 +1,46 @@
+1.Built in methods using 2 hashsets :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> hs = new HashSet<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();//3
+        for(int i=0;i<n;i++){
+            hs.add(sc.nextInt());//10 20 30
+        }
+        HashSet<Integer> hs2 = new HashSet<>();
+        int m = sc.nextInt();//3
+        for(int i=0;i<m;i++){
+            hs2.add(sc.nextInt());//20 30 40
+        }
+        System.out.println(hs.addAll(hs2));//true -> means added
+        System.out.print(hs);// 10 20 30 40 -> order differs
+        System.out.println(hs.removeAll(hs2));//true -> means removed all common elements in hs
+        System.out.print(hs);// 10 -> 20 , 30 are common and removed only from hs
+        System.out.print(hs2);// 20 30 40 -> og set
+        System.out.println(hs.retainAll(hs2));// true ->
+        means collected all common elements from both sets and stored it in hs !!
+        System.out.print(hs);// hs only has common elements now -> 20 , 30
+    }
+}
+
+
+2.Built in Functions of Hashset using 1 set:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		HashSet<Integer> h = new HashSet<>();
+		Scanner sc = new Scanner(System.in);
+		int nums = sc.nextInt();
+		for(int i=0; i<nums; i++) {
+			h.add(sc.nextInt());
+		}
+		h.remove(20);
+		System.out.println("After Removing 20: "+h);
+		System.out.println("Chacking for 30: "+h.contains(30));
+		System.out.println("Size: "+h.size());
+		System.out.println("Is the set empty or not: "+h.isEmpty());
+		h.clear();
+	    System.out.println("clear: "+h);
+	}
+}
