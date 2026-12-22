@@ -145,4 +145,343 @@ class Main {
         q.clear();
         System.out.println("10. clear(): " + q);
     }
-}priority,dequeue
+}
+
+
+JAVA COLLECTION FRAMEWORK – PRIORITY QUEUE
+1. Introduction
+PriorityQueue is a class in Java Collection Framework used to store elements based on their priority.
+-> PriorityQueue follows the Heap data structure.
+-> By default, it follows Min Heap (smallest element has highest priority).
+-> It does not maintain insertion order.
+-> It allows duplicate elements.
+-> It does not allow null values.
+-> It is not synchronized.
+-> It belongs to the java.util package.
+
+import java.util.*;
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+2. ADDING ELEMENTS
+1. add()
+Adds an element to the PriorityQueue. Throws an exception if insertion fails.
+Syntax:
+pq.add(element);
+Example:
+pq.add(30);
+pq.add(10);
+pq.add(20);
+
+2. offer()
+Adds an element to the PriorityQueue. Returns true if the element is added successfully.
+Syntax:
+pq.offer(element);
+Example:
+pq.offer(40);
+pq.offer(50);
+
+3. ACCESSING ELEMENTS
+3. peek()
+Returns the highest-priority element (smallest element by default) without removing it. Returns null if the queue is empty.
+Syntax:
+pq.peek();
+Example:
+System.out.println(pq.peek());
+
+4. element()
+Returns the highest-priority element without removing it. Throws an exception if the queue is empty.
+Syntax:
+pq.element();
+Example:
+System.out.println(pq.element());
+
+4. REMOVING ELEMENTS
+5. poll()
+Removes and returns the highest-priority element. Returns null if the queue is empty.
+Syntax:
+pq.poll();
+Example:
+pq.poll();
+
+6. remove()
+Removes and returns the highest-priority element. Throws an exception if the queue is empty.
+Syntax:
+pq.remove();
+Example:
+pq.remove();
+
+7. clear()
+Removes all elements from the PriorityQueue.
+Syntax:
+pq.clear();
+
+5. SEARCHING ELEMENTS
+8. contains()
+Checks whether the specified element is present. Returns true or false.
+Syntax:
+pq.contains(element);
+Example:
+System.out.println(pq.contains(20));
+
+6. SIZE AND STATUS METHODS
+9. size()
+Returns the number of elements present in the PriorityQueue.
+Syntax:
+pq.size();
+
+10. isEmpty()
+Checks whether the PriorityQueue is empty. Returns true or false.
+Syntax:
+pq.isEmpty();
+
+11. toArray()
+Converts the PriorityQueue elements into an array.
+Syntax:
+Object[] arr = pq.toArray();
+
+12. iterator()
+Returns an iterator to traverse the elements of the PriorityQueue. The iteration order is not guaranteed to be priority order.
+Syntax:
+Iterator<Integer> it = pq.iterator();
+
+7. SORTING AND REVERSING
+These methods belong to the Collections class.
+13. Collections.max()
+Returns the maximum element in the PriorityQueue.
+Syntax:
+Collections.max(pq);
+
+14. Collections.min()
+Returns the minimum element in the PriorityQueue.
+Syntax:
+Collections.min(pq);
+
+15. Collections.reverseOrder()
+Creates a reverse-order comparator. It can be used to create a Max Heap (largest element has highest priority).
+Syntax:
+PriorityQueue<Integer> pq =
+    new PriorityQueue<>(Collections.reverseOrder());
+
+8. IMPORTANT DIFFERENCES
+add() vs offer()
+-> add() – Adds an element and throws an exception if insertion fails.
+-> offer() – Adds an element and returns false if insertion fails.
+
+peek() vs element()
+-> peek() – Returns the highest-priority element; returns null if empty.
+-> element() – Returns the highest-priority element; throws an exception if empty.
+
+poll() vs remove()
+-> poll() – Removes the highest-priority element; returns null if empty.
+-> remove() – Removes the highest-priority element; throws an exception if empty.
+
+9. MIN HEAP AND MAX HEAP
+Min Heap
+Smallest element has the highest priority.
+Syntax:
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+Max Heap
+Largest element has the highest priority.
+Syntax:
+PriorityQueue<Integer> pq =
+    new PriorityQueue<>(Collections.reverseOrder());
+
+10. SIMPLE PRIORITY QUEUE PROGRAM
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        pq.add(40);
+        System.out.println("Priority Queue: " + pq);
+		System.out.println("Peek: " + pq.peek());
+        System.out.println("Poll: " + pq.poll());
+        System.out.println("Contains 20: " + pq.contains(20));
+        System.out.println("Size: " + pq.size());
+        pq.clear();
+        System.out.println("Is Empty: " + pq.isEmpty());
+    }
+}
+Output:
+Priority Queue: [10, 30, 20, 40]
+Peek: 10
+Poll: 10
+Contains 20: true
+Size: 3
+Is Empty: true
+
+
+JAVA COLLECTION FRAMEWORK – PRIORITY QUEUE
+1. Introduction
+PriorityQueue is a class in Java Collection Framework used to store elements based on their priority.
+-> PriorityQueue follows the Heap data structure.
+-> By default, it follows Min Heap (smallest element has highest priority).
+-> It does not maintain insertion order.
+-> It allows duplicate elements.
+-> It does not allow null values.
+-> It is not synchronized.
+-> It belongs to the java.util package.
+
+Syntax:
+import java.util.*;
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+2. ADDING ELEMENTS
+1. add()
+Adds an element to the PriorityQueue. Throws an exception if insertion fails.
+Syntax:
+pq.add(element);
+Example:
+pq.add(30);
+pq.add(10);
+pq.add(20);
+
+2. offer()
+Adds an element to the PriorityQueue. Returns true if the element is added successfully.
+Syntax:
+pq.offer(element);
+Example:
+pq.offer(40);
+pq.offer(50);
+
+3. ACCESSING ELEMENTS
+3. peek()
+Returns the highest-priority element (smallest element by default) without removing it. Returns null if the queue is empty.
+Syntax:
+pq.peek();
+Example:
+System.out.println(pq.peek());
+
+4. element()
+Returns the highest-priority element without removing it. Throws an exception if the queue is empty.
+Syntax:
+pq.element();
+Example:
+System.out.println(pq.element());
+
+4. REMOVING ELEMENTS
+5. poll()
+Removes and returns the highest-priority element. Returns null if the queue is empty.
+Syntax:
+pq.poll();
+Example:
+pq.poll();
+
+6. remove()
+Removes and returns the highest-priority element. Throws an exception if the queue is empty.
+Syntax:
+pq.remove();
+Example:
+pq.remove();
+
+7. clear()
+Removes all elements from the PriorityQueue.
+Syntax:
+pq.clear();
+
+5. SEARCHING ELEMENTS
+8. contains()
+Checks whether the specified element is present. Returns true or false.
+Syntax:
+pq.contains(element);
+Example:
+System.out.println(pq.contains(20));
+
+6. SIZE AND STATUS METHODS
+9. size()
+Returns the number of elements present in the PriorityQueue.
+Syntax:
+pq.size();
+
+10. isEmpty()
+Checks whether the PriorityQueue is empty. Returns true or false.
+Syntax:
+pq.isEmpty();
+
+
+11. toArray()
+Converts the PriorityQueue elements into an array.
+Syntax:
+Object[] arr = pq.toArray();
+
+12. iterator()
+Returns an iterator to traverse the elements of the PriorityQueue. The iteration order is not guaranteed to be priority order.
+Syntax:
+Iterator<Integer> it = pq.iterator();
+
+
+7. SORTING AND REVERSING
+These methods belong to the Collections class.
+
+13. Collections.max()
+Returns the maximum element in the PriorityQueue.
+Syntax:
+Collections.max(pq);
+
+14. Collections.min()
+Returns the minimum element in the PriorityQueue.
+Syntax:
+Collections.min(pq);
+
+15. Collections.reverseOrder()
+Creates a reverse-order comparator. It can be used to create a Max Heap (largest element has highest priority).
+Syntax:
+PriorityQueue<Integer> pq =
+    new PriorityQueue<>(Collections.reverseOrder());
+
+8. IMPORTANT DIFFERENCES
+add() vs offer()
+-> add() – Adds an element and throws an exception if insertion fails.
+-> offer() – Adds an element and returns false if insertion fails.
+
+peek() vs element()
+-> peek() – Returns the highest-priority element; returns null if empty.
+-> element() – Returns the highest-priority element; throws an exception if empty.
+
+poll() vs remove()
+-> poll() – Removes the highest-priority element; returns null if empty.
+-> remove() – Removes the highest-priority element; throws an exception if empty.
+
+9. MIN HEAP AND MAX HEAP
+Min Heap
+Smallest element has the highest priority.
+Syntax:
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+Max Heap
+Largest element has the highest priority.
+Syntax:
+PriorityQueue<Integer> pq =
+    new PriorityQueue<>(Collections.reverseOrder());
+
+10. SIMPLE PRIORITY QUEUE PROGRAM
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+       PriorityQueue<Integer> pq = new PriorityQueue<>();
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        pq.add(40);
+        System.out.println("Priority Queue: " + pq);
+        System.out.println("Peek: " + pq.peek());
+        System.out.println("Poll: " + pq.poll());
+        System.out.println("Contains 20: " + pq.contains(20));
+        System.out.println("Size: " + pq.size());
+        pq.clear();
+        System.out.println("Is Empty: " + pq.isEmpty());
+    }
+}
+Output:
+Priority Queue: [10, 30, 20, 40]
+Peek: 10
+Poll: 10
+Contains 20: true
+Size: 3
+Is Empty: true
+
+
+
