@@ -118,3 +118,31 @@ class TreeSetAllMethodsDemo {
         System.out.println("20. subSet(10, 30): " + ts.subSet(10, 30)); 
     }
 }
+
+
+5.Builtin Functions of Queue: (using linkedlist)
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println("1. add(): " + q);
+        boolean isAdded = q.offer(40);
+        System.out.println("2. offer(40): " + isAdded + " -> Queue: " + q);
+        int removedElem = q.remove();
+        System.out.println("3. remove(): " + removedElem + " -> Queue: " + q);
+        Integer polledElem = q.poll();
+        System.out.println("4. poll(): " + polledElem + " -> Queue: " + q);
+        int headElem = q.element();
+        System.out.println("5. element(): " + headElem + " -> Queue: " + q);
+        Integer peekedElem = q.peek();
+        System.out.println("6. peek(): " + peekedElem + " -> Queue: " + q);
+        System.out.println("7. size(): " + q.size());
+        System.out.println("8. isEmpty(): " + q.isEmpty());
+        System.out.println("9. contains(30): " + q.contains(30));
+        q.clear();
+        System.out.println("10. clear(): " + q);
+    }
+}priority,dequeue
