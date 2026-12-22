@@ -44,3 +44,77 @@ class Main {
 	    System.out.println("clear: "+h);
 	}
 }
+
+
+3.LinkedHashSet Builtin Function:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		LinkedHashSet<Integer> h = new LinkedHashSet<>();
+		Scanner sc = new Scanner(System.in);
+		int nums = sc.nextInt();
+		for(int i=0; i<nums; i++) {
+			h.add(sc.nextInt());
+		}
+		h.remove(20);
+		System.out.println("After Removing 20: "+h);
+		System.out.println("Chacking for 30: "+h.contains(30));
+		System.out.println("Size: "+h.size());
+		System.out.println("Is the set empty or not: "+h.isEmpty());
+		h.clear();
+	    System.out.println("clear: "+h);
+	}
+}
+
+
+4.TeeSet Builtin Functions:
+import java.util.*;
+class TreeSetAllMethodsDemo {
+    public static void main(String[] args) {
+        TreeSet<Integer> ts = new TreeSet<>();
+        ts.add(30);
+        ts.add(10);
+        ts.add(20);
+        System.out.println("1. add(): " + ts); 
+        ts.remove(10);
+        System.out.println("2. remove(10): " + ts); 
+        System.out.println("3. contains(20): " + ts.contains(20));
+        System.out.println("4. size(): " + ts.size());
+        System.out.println("5. isEmpty(): " + ts.isEmpty()); 
+        ts.clear();
+        System.out.println("6. clear(): " + ts);
+        ts.add(10);
+        ts.add(20);
+        TreeSet<Integer> ts2 = new TreeSet<>();
+        ts2.add(20);
+        ts2.add(30);
+        ts.addAll(ts2);
+        System.out.println("7. addAll(): " + ts); 
+        ts.removeAll(ts2);
+        System.out.println("8. removeAll(): " + ts); 
+        ts.add(20);
+        ts.add(30);
+        ts.retainAll(ts2);
+        System.out.println("9. retainAll(): " + ts); 
+        ts.add(10); 
+        Iterator<Integer> it = ts.iterator();
+        System.out.print("10. iterator(): ");
+        while (it.hasNext()) {
+            System.out.print(it.next() + " "); 
+        }
+        System.out.println();
+        System.out.println("11. first(): " + ts.first()); 
+        System.out.println("12. last(): " + ts.last());   
+        System.out.println("13. higher(20): " + ts.higher(20)); 
+        System.out.println("14. lower(20): " + ts.lower(20));   
+        System.out.println("15. ceiling(15): " + ts.ceiling(15)); 
+        System.out.println("16. floor(25): " + ts.floor(25));     
+        System.out.println("17. pollFirst(): " + ts.pollFirst() + " -> Remaining: " + ts); 
+        System.out.println("18. pollLast(): " + ts.pollLast() + " -> Remaining: " + ts);   
+        ts.add(10);
+        ts.add(30); 
+        System.out.println("19. descendingSet(): " + ts.descendingSet()); 
+        ts.add(40); 
+        System.out.println("20. subSet(10, 30): " + ts.subSet(10, 30)); 
+    }
+}
