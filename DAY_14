@@ -1,0 +1,107 @@
+1.Recursion (tail):
+import java.util.*;
+class Main{
+     static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        display(n);
+    }
+}
+
+
+2.Sum of N natural Numbers:
+import java.util.*;
+class Main{
+     static int display(int n){
+        if(n==0)
+        return 0;
+        else
+        return n + display(n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int s = display(n);
+        System.out.println("Sum of n natural number: "+s);
+    }
+}
+
+3.Factorial of the given number:
+import java.util.*;
+class Main{
+     static int fact(int n){
+        if(n==0 || n==1)
+        return 1;
+        else
+        return n*fact(n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int f = fact(n);
+        System.out.println("Factorial of "+n+" is "+f);
+    }
+}
+
+
+4.Fibonacci term of given number:
+import java.util.*;
+class Main{
+     static int fib(int n){
+        if(n==0 || n==1)
+        return n;
+        else
+        return fib(n-1)+fib(n-2);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int f = fib(n);
+        System.out.println("Fibonacci term of "+n+" is "+f);
+    }
+}
+
+
+5.MCQ:
+import java.util.*;
+class Main{
+     static void f(int n){
+        if(n==0)
+        return;
+        f(n-1);
+        f(n-1);
+        System.out.print("*");
+    }
+    public static void main (String[] args) {
+        f(3);
+    }
+}
+
+
+6.Product of the Digit:
+import java.util.*;
+class Main{
+    static int p(int n){
+        if(n==0)
+        return 1;
+        int r=p(n/10);
+        return r*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = p(n);
+        System.out.print("Product of Digit: "+ans);
+    }
+}
+
+
+
+
+
