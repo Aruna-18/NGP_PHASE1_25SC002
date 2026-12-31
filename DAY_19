@@ -1,1 +1,77 @@
-
+1.Queue using Linkedlist:
+import java.util.*;
+class Node{
+    int d;
+    Node next;
+    Node(int d){
+        this.d=d;
+        this.next=null;
+    }
+}
+class Queue{
+    Node f,r;
+    Queue(){
+        this.f=null;
+        this.r=null;
+    }
+    void enqueue(int d){
+        Node n = new Node(d);
+        if(r==null){
+            f=n;
+            r=n;
+        }
+        r.next=n;
+        r=n;
+         System.out.println(r.d+" ");
+    }
+    void dequeue(){
+        if(f==null){
+             System.out.println("   Queue is empty");
+             return;
+        }
+         System.out.println(f.d);
+    }
+    void display(){
+        if(f==null && r==null){
+             System.out.println("queue is empty");
+             return;
+        }
+        Node t=f;
+        while(t!=null){
+             System.out.println(t.d+" ");
+             t=t.next;
+        }
+    }
+    
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        Queue q = new Queue();
+        while(true){
+            System.out.println("1.Enqueue");
+             System.out.println("2.Dequeue");
+              System.out.println("3.Display");
+               System.out.println("4.Exit");
+                 System.out.println("Enter your choice");
+                  int c = sc.nextInt();
+                   switch(c){
+                       case 1:
+                            System.out.println("Enter the element:");
+                             int d = sc.nextInt();
+                              q.enqueue(d);
+                               break;
+                        case 2:
+                             q.dequeue();
+                              break;
+                        case 3:
+                             q.display();
+                              break;
+                        case 4:
+                            return;
+                        default:
+                             System.out.println("Ivalid");
+                   }
+        }
+    }
+}
