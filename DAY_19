@@ -20,8 +20,9 @@ class Queue{
             f=n;
             r=n;
         }
+        else{
         r.next=n;
-        r=n;
+        r=n;}
          System.out.println(r.d+" ");
     }
     void dequeue(){
@@ -29,10 +30,11 @@ class Queue{
              System.out.println("   Queue is empty");
              return;
         }
-         System.out.println(f.d);
+         System.out.println(f.d+" ");
+         f=f.next;
     }
     void display(){
-        if(f==null && r==null){
+        if(f==null){
              System.out.println("queue is empty");
              return;
         }
@@ -75,3 +77,119 @@ class Main{
         }
     }
 }
+
+
+2.Reverse the String using Stack array:
+import java.util.*;
+class Stack{
+    int top;
+    int n;
+    char a[];
+    Stack(int s){
+       this.n=s;
+       this.top=-1;
+       a=new char[n];
+    }
+    void push(char c){
+        if(top==n-1){
+            System.out.print("Stack overflow");
+            return;
+        }
+        else{
+            a[++top]=c;
+        }
+    }
+    char pop(){
+        if(top==-1){
+            System.out.print("Stack is empty");
+            return '\0';
+        }
+        return a[top--];
+    }
+    void display(){
+        for(int i=top;i>=0;i--){
+            System.out.print(a[i]+" ");
+        }
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        String s = sc.nextLine();
+        Stack st = new Stack(s.length());
+        for(int i=0;i<s.length();i++){
+            char c = s.charAt(i);
+            st.push(c);
+        }
+        while(st.top!=-1){
+            System.out.print(st.pop());
+        }
+    }
+}
+
+
+3.Reversing the number using Stack array:
+import java.util.*;
+class Stack{
+    int top;
+    int n;
+    int a[];
+    Stack(int s){
+       this.n=s;
+       this.top=-1;
+       a=new int[n];
+    }
+    void push(int d){
+        if(top==n-1){
+            System.out.print("Stack overflow");
+            return;
+        }
+        else{
+            a[++top]=d;
+        }
+    }
+    int pop(){
+        if(top==-1){
+            System.out.print("Stack is empty");
+            return '\0' ;
+        }
+        return a[top--];
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int n = sc.nextInt();
+        Stack s = new Stack(15);
+        String str = String.valueOf(n);
+        for(int i=0;i<str.length();i++){
+            s.push(str.charAt(i)-'0');
+        }
+        while(s.top!=-1){
+            System.out.print(s.pop());
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
